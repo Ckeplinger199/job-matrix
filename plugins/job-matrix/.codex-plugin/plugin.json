@@ -1,0 +1,35 @@
+{
+  "name": "job-matrix",
+  "version": "1.0.0",
+  "description": "A privacy-first Codex career operating system for verified job discovery, Gmail signals, a canonical pipeline matrix, truthful applications, outreach, and interview preparation.",
+  "author": {
+    "name": "Job Matrix contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "jobs",
+    "career",
+    "applications",
+    "gmail",
+    "linkedin",
+    "pipeline"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Job Matrix",
+    "shortDescription": "Run a verified job search from signals to interviews.",
+    "longDescription": "Job Matrix gives Codex one private candidate profile and one auditable workbook for high-signal discovery, Gmail and recruiter updates, truthful tailoring, approval-gated applications, follow-ups, and interview preparation.",
+    "developerName": "Job Matrix contributors",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use $job-matrix to find and verify the best roles for me, then update my Job Matrix.",
+      "Use $gmail-job-signals to reconcile recruiter and application updates from my verified Gmail account.",
+      "Use $job-matrix-daily-brief to work today's highest-value career actions."
+    ]
+  }
+}

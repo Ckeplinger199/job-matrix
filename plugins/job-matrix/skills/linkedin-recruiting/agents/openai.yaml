@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn Recruiting"
+  short_description: "Research jobs, companies, and recruiters"
+  default_prompt: "Use $linkedin-recruiting to investigate this LinkedIn job or recruiter."

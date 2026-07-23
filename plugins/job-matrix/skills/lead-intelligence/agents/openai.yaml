@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lead Intelligence"
+  short_description: "Detect high-signal and overlooked job leads"
+  default_prompt: "Use $lead-intelligence to uncover overlooked job leads and explain the evidence."

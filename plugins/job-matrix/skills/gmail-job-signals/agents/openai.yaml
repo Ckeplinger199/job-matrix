@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gmail Job Signals"
+  short_description: "Reconcile verified career mail into the matrix"
+  default_prompt: "Use $gmail-job-signals to review my verified Gmail account read-only and update Job Matrix from strong evidence."

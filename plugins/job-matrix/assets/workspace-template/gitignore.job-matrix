@@ -1,0 +1,17 @@
+# Job Matrix private state
+context/candidate-profile.md
+context/CURRENT_STATE.md
+outputs/job-search/Job_Matrix.xlsx
+job-packets/
+resumes/
+receipts/
+emails/
+screenshots/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*token*.json
+*oauth*.json

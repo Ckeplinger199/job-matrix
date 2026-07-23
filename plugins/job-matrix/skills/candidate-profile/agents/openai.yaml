@@ -1,0 +1,4 @@
+interface:
+  display_name: "Candidate Profile"
+  short_description: "Maintain verified application facts and answers"
+  default_prompt: "Use $candidate-profile to prepare my verified job application profile."

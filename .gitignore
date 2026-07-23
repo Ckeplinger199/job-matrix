@@ -1,0 +1,26 @@
+# Private candidate state
+context/candidate-profile.md
+context/CURRENT_STATE.md
+outputs/job-search/Job_Matrix.xlsx
+job-packets/
+resumes/
+receipts/
+emails/
+screenshots/
+
+# Secrets and local auth
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*token*.json
+*oauth*.json
+
+# Local tool state
+.DS_Store
+node_modules/
+tmp/
+*.log
+*.inspect.ndjson

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Search"
+  short_description: "Find, verify, score, and shortlist live jobs"
+  default_prompt: "Use $job-search to find and rank live jobs that fit my background."

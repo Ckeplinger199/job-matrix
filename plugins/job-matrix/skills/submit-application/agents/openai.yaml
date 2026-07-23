@@ -1,0 +1,4 @@
+interface:
+  display_name: "Submit Application"
+  short_description: "Fill and submit applications with approval"
+  default_prompt: "Use $submit-application to fill this application and pause for my final approval."

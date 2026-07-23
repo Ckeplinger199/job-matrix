@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Matrix Daily Brief"
+  short_description: "Turn verified changes into today's three actions"
+  default_prompt: "Use $job-matrix-daily-brief to reconcile my career pipeline and give me today's three highest-value actions."

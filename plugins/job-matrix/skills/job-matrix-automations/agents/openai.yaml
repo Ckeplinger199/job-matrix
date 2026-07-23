@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Matrix Automations"
+  short_description: "Install and manage the standard recurring runs"
+  default_prompt: "Use $job-matrix-automations to install the standard Job Matrix automations for this workspace."

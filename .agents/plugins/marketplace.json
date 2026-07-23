@@ -1,0 +1,20 @@
+{
+  "name": "job-matrix",
+  "interface": {
+    "displayName": "Job Matrix"
+  },
+  "plugins": [
+    {
+      "name": "job-matrix",
+      "source": {
+        "source": "local",
+        "path": "./plugins/job-matrix"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tailor Application"
+  short_description: "Create truthful job-specific application materials"
+  default_prompt: "Use $tailor-application to prepare a truthful application packet for this job."

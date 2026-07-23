@@ -1,0 +1,4 @@
+interface:
+  display_name: "Set Up Job Matrix"
+  short_description: "Create a private Job Matrix workspace"
+  default_prompt: "Use $job-matrix-setup to initialize Job Matrix here without overwriting my existing files."

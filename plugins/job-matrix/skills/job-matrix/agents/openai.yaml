@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Matrix"
+  short_description: "Run the career pipeline from signals to interviews"
+  default_prompt: "Use $job-matrix to work my highest-value job-search actions and keep the matrix current."

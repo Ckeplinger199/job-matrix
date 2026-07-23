@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manage Job Pipeline"
+  short_description: "Track applications, follow-ups, and outcomes"
+  default_prompt: "Use $manage-job-pipeline to update my application tracker and next actions."
