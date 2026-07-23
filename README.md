@@ -72,4 +72,4 @@ python3 /path/to/plugin-creator/scripts/validate_plugin.py plugins/job-matrix
 ./scripts/privacy-audit.sh
 ```
 
-The privacy audit is intentionally conservative. Review the staged diff before every public push even when the script passes.
+
